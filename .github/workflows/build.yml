@@ -135,8 +135,8 @@ jobs:
 
           public class TntFireClient implements ClientModInitializer {
               // Hız ayarları (1 tick = 0,05 saniye). Küçük sayı = daha hızlı.
-              private static final int AIM_DOWN_TICKS = 3;
-              private static final int AIM_BACK_TICKS = 3;
+              private static final int AIM_DOWN_TICKS = 1;
+              private static final int AIM_BACK_TICKS = 2;
               // Vagonun dünyada görünmesi için en fazla beklenecek süre.
               private static final int CART_TIMEOUT_TICKS = 20;
 
